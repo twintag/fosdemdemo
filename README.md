@@ -6,7 +6,7 @@ server that connects to MySQL, PostgreSQL, and SQLite databases simultaneously.
 
 ## Architecture
 
-![image info](./architecture.md)
+![image info](./architecture.png)
 
 ## Quick Start
 
